@@ -1,6 +1,6 @@
 # Wstęp
 
-Dla klientów budujących własny interfejs do rejestracji pacjentów stworzyliśmy dedykowany interfejs REST API o nazwie Medfile Widget API tzw. API do rejestracji online. Usługa umożliwia wyszukanie m.in. specjalisty, usługi oraz terminu. Następnie dedykowany endpoint umożliwia finalizację rejestracji bez wychodzenia z Państwa aplikacji.
+Dla klientów budujących własny interfejs do rejestracji pacjentów stworzyliśmy dedykowany interfejs REST API o nazwie Medfile Widget API tzw. API do rejestracji online. Usługa umożliwia wyszukanie m.in. specjalisty, usługi oraz terminu. Następnie endpoint `POST /visits` umożliwia finalizację rejestracji bez wychodzenia z Państwa aplikacji.
 
 ## Podstawowe informacje
 

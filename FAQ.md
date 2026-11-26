@@ -14,10 +14,10 @@ Testowanie API możliwe jest przez 90 dni za darmo.
 
 ## Nie chcę używać formularza Medfile do umawiania wizyt pacjentów, jakie są inne możliwości?
 
-Jeżeli chcą Państwo samodzielnie zapisać pacjenta do kalendarza proszę skorzystać z dokumentacji: [Rejestrowanie wizyt przez REST API](./Rejestrowanie-wizyt-przez-api.md)
+Wizytę można zarejestrować bezpośrednio w Medfile Widget API przez endpoint `POST /visits`. Opis parametrów i odpowiedzi znajduje się w [interaktywnej dokumentacji](https://wapi.medfile.pl/docs#/).
 
 ## Chcę nie tylko umówić wizytę, ale też mieć możliwość przeniesienia lub anulowania wizyty pacjenta.
 
-Ten interfejs nie umożliwia takiej integracji. Aby mieć możliwość zarządzania kalendarzem oraz pacjentami mogą Państwo skorzystać z naszego dodatkowego interfejsu Medfile API (FHIR). 
+Widget API umożliwia anulowanie wizyty (`POST /visits/cancel`), szczegóły w [interaktywnej dokumentacji](https://wapi.medfile.pl/docs#/). Nie umożliwia natomiast przenoszenia wizyt. Aby mieć możliwość pełnego zarządzania kalendarzem oraz pacjentami mogą Państwo skorzystać z naszego dodatkowego interfejsu Medfile API (FHIR). 
 
 Dokumentacja Medfile API (FHIR): w budowie
