@@ -8,13 +8,13 @@ Dla klientów budujących własny interfejs do rejestracji pacjentów stworzyli�
 - Interaktywna dokumentacja: https://wapi.medfile.pl/docs 
 - Demo całego procesu rezerwacji: https://wapi.medfile.pl/demo.html
 - Autoryzacja: nagłówek `AuthorizationToken: <token>`
-- Testowy token: **DemoToken**
+- Token testowy: na prośbę wysłaną na adres integracja@medfile.pl
 
 ## Demo procesu rezerwacji
 
 Pod adresem [https://wapi.medfile.pl/demo.html](https://wapi.medfile.pl/demo.html) dostępna jest gotowa strona demonstracyjna, która krok po kroku przeprowadza przez cały proces rezerwacji z użyciem Widget API:
 
-1. Podanie tokenu (np. **DemoToken**) i wybór usługi (`GET /services`).
+1. Podanie tokenu (np. testowego) i wybór usługi (`GET /services`).
 2. Wybór lokalizacji (`GET /facilities`) i lekarza (`GET /users`).
 3. Wybór wolnego terminu (`GET /slots`).
 4. Wprowadzenie danych pacjenta i rezerwacja wizyty (`POST /visits`), w tym opcjonalnie identyfikator krajowy (`GET /document-types`), adres i dane do faktury.
